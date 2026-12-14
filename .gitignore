@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Keep clinical datasets and generated reports out of source control.
+data/
+*.csv
+sample_ecg_wave.png
